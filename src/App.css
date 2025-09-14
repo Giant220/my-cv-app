@@ -1,0 +1,110 @@
+body {
+  font-family: arial;
+  background-color: #1e1e2f;
+  color: wheat;
+  font-size: 18px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1% 2%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.navbar .links a {
+  color: whitesmoke;
+  margin-left: 5%;
+  text-decoration: none;
+  font-size: 35px;
+}
+.home {
+  padding: 2rem;
+}
+.top-row {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.top-row .card {
+  flex: 1;
+}
+.card {
+  background: #2c2c38;
+  border-radius: 14px;
+  padding: 3%;
+}
+
+.card h2 {
+  color: #00aaff;
+}
+.big-card {
+  text-align: center;
+}
+
+.skills-list li {
+  display: inline-block;
+  margin: 1%;
+  padding: 0.6% 1.2%;
+  border-radius: 8px;
+  background: black;
+  color: red;
+}
+.profile-pic {
+  width: 200px;   
+  height: 200px;  
+  object-fit: cover;  
+  border-radius: 50%;
+}
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 1%;
+}
+
+.profile-text {
+  flex: 2;
+}
+.bio {
+  font-style: italic;
+  color: wheat;
+}
+.contact {
+  padding: 5%;
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+.contact input,
+.contact textarea {
+  margin: 1% 0;
+  padding: 2%;
+  border-radius: 8px;
+  background: black;
+  color: white;
+}
+
+.contact button {
+  margin-top: 2%;
+  padding: 3%;
+  background: #00aaff;
+  color: white;
+  border-radius: 8px;
+  font-size: 150%;
+  cursor: pointer;
+}
+
+.error {
+  color: #ff5555;
+  font-weight: bold;
+}
+.card h1{
+    color: #00aaff;
+
+}
